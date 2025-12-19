@@ -1,0 +1,114 @@
+/* FONT */
+@font-face {
+  font-family: StayAndShine;
+  src: url("fonts/StayAndShine.ttf");
+}
+@font-face {
+  font-family: InternetFriends;
+  src: url("fonts/InternetFriends.ttf");
+}
+@font-face {
+  font-family: ChickenPie;
+  src: url("fonts/ChickenPie.ttf");
+}
+@font-face {
+  font-family: Blacklisted;
+  src: url("fonts/Blacklisted.ttf");
+}
+
+/* GLOBAL */
+body {
+  margin: 0;
+  background: linear-gradient(#fff1f7, #eaf6ff);
+  text-align: center;
+  overflow: hidden;
+}
+
+section {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.active {
+  display: flex;
+}
+
+/* COUNTDOWN */
+#countdown {
+  font-family: StayAndShine;
+  font-size: 100px;
+  color: #ff9aa2;
+  animation: bounce 1s infinite;
+}
+
+.tap {
+  font-family: InternetFriends;
+  color: #a0c4ff;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-20px); }
+}
+
+/* TITLE */
+.title {
+  font-family: StayAndShine;
+  font-size: 48px;
+  color: #ff8fab;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  to { text-shadow: 0 0 30px #ffd6e8; }
+}
+
+/* NOTIFY */
+.notify {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  font-family: InternetFriends;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #ffd6e8;
+  font-family: InternetFriends;
+}
+
+/* ENVELOPE */
+.envelope {
+  font-family: InternetFriends;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* LETTER */
+.letter {
+  font-family: ChickenPie;
+  color: #ff8fab;
+  background: white;
+  padding: 20px;
+  width: 80%;
+  border-radius: 20px;
+}
+
+/* FINAL */
+.final {
+  font-family: Blacklisted;
+  font-size: 32px;
+  color: #a0c4ff;
+  animation: fade 2s infinite alternate;
+}
+
+@keyframes fade {
+  to { opacity: 0.4; }
+}
